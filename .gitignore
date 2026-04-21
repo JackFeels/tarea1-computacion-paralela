@@ -1,0 +1,27 @@
+# Compilados
+*.o
+*.out
+*.a
+*.so
+
+# Ejecutables
+matmul_bench
+a.out
+
+# Carpetas de build
+build/
+cmake-build-*/
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Python si usaste scripts
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Sistema
+.DS_Store
